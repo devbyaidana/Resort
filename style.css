@@ -1,0 +1,42 @@
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.05);
+}
+
+::-webkit-scrollbar-thumb {
+    background: #0ea5e9;
+    border-radius: 5px;
+}
+
+/* Glassmorphism Classes */
+.glass-light {
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.glass-dark {
+    background: rgba(15, 23, 42, 0.8);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Soft Animated Background Gradients */
+.gradient-glow {
+    background: radial-gradient(circle at 50% 20%, rgba(14, 165, 233, 0.15) 0%, rgba(255, 255, 255, 0) 70%);
+}
+
+.dark .gradient-glow {
+    background: radial-gradient(circle at 50% 20%, rgba(14, 165, 233, 0.2) 0%, rgba(15, 23, 42, 0) 70%);
+}
+
+/* Carousel Fade Transition */
+.slide-fade {
+    transition: opacity 0.8s ease-in-out;
+}
